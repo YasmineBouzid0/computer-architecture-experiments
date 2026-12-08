@@ -1,0 +1,21 @@
+Using private SSH key [/Users/yasminebouzid/.ssh/google_compute_engine] to log in.
+=== current GRUB_CMDLINE_LINUX_DEFAULT ===
+GRUB_CMDLINE_LINUX_DEFAULT="quiet splash"
+=== new line ===
+GRUB_CMDLINE_LINUX_DEFAULT="console=ttyS0,115200 mitigations=off nopti nospectre_v1 nospectre_v2"
+Check GRUB_DISABLE_OS_PROBER documentation entry.
+Adding boot menu entry for UEFI Firmware Settings ...
+done
+=== rebooting now ===
+Connection to 34.69.122.194 closed by remote host.
+
+Recommendation: To check for possible causes of SSH connectivity issues and get
+recommendations, rerun the ssh command with the --troubleshoot option.
+
+gcloud compute ssh meltdown-lab --project=project-4d8f25a5-6691-4a38-8d6 --zone=us-central1-a --troubleshoot
+
+Or, to investigate an IAP tunneling issue:
+
+gcloud compute ssh meltdown-lab --project=project-4d8f25a5-6691-4a38-8d6 --zone=us-central1-a --troubleshoot --tunnel-through-iap
+
+ERROR: (gcloud.compute.ssh) [/usr/bin/ssh] exited with return code [255].

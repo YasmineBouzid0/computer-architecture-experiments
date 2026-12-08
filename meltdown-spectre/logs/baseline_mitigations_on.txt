@@ -1,0 +1,29 @@
+Using private SSH key [/Users/yasminebouzid/.ssh/google_compute_engine] to log in.
+===== CPU =====
+CPU(s):                                  2
+Vendor ID:                               GenuineIntel
+Model name:                              Intel(R) Xeon(R) CPU @ 2.30GHz
+Flags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ss ht syscall nx pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology nonstop_tsc cpuid tsc_known_freq pni pclmulqdq ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm abm pti ssbd ibrs ibpb stibp fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid xsaveopt arat md_clear arch_capabilities
+NUMA node0 CPU(s):                       0,1
+
+===== kernel cmdline =====
+BOOT_IMAGE=/boot/vmlinuz-6.8.0-1073-gcp root=PARTUUID=f98f3b98-b305-4949-9efe-27d09c2fe7dc ro console=ttyS0,115200 panic=-1
+
+===== vulnerabilities (DEFAULT, mitigations ON) =====
+gather_data_sampling:  Not affected
+indirect_target_selection: Mitigation: Aligned branch/return thunks
+itlb_multihit:         Not affected
+l1tf:                  Mitigation: PTE Inversion
+mds:                   Mitigation: Clear CPU buffers; SMT Host state unknown
+meltdown:              Mitigation: PTI
+mmio_stale_data:       Vulnerable: Clear CPU buffers attempted, no microcode; SMT Host state unknown
+reg_file_data_sampling: Not affected
+retbleed:              Mitigation: IBRS
+spec_rstack_overflow:  Not affected
+spec_store_bypass:     Mitigation: Speculative Store Bypass disabled via prctl
+spectre_v1:            Mitigation: usercopy/swapgs barriers and __user pointer sanitization
+spectre_v2:            Mitigation: IBRS; IBPB: conditional; STIBP: conditional; RSB filling; PBRSB-eIBRS: Not affected; BHI: SW loop, KVM: SW loop
+srbds:                 Not affected
+tsa:                   Not affected
+tsx_async_abort:       Not affected
+vmscape:               Not affected

@@ -1,0 +1,67 @@
+Device: Tesla T4   run_id: Tesla_T4_20261128_200116
+seq_len=256 batch=1 epochs=1 n_examples=2
+steady epoch=372.4s step=186182.5ms peak_mem=10.543GB
+
+======================================================================
+BEFORE FINE-TUNING
+======================================================================
+
+--- PROMPT: What is the difference between a GPU and a TPU?
+<start_of_turn>user
+What is the difference between a GPU and a TPU?<end_of_turn>
+<start_of_turn>model
+Okay, let's break down the differences between GPUs and TPUs – they're both specialized processors designed for specific types of computations, but they're optimized for different workloads. Here's a detailed comparison:
+
+**1. GPUs (Graphics Processing Units)**
+
+* **Origin:** Originally designed for accelerating graphics rendering in video games and other visual applications.
+* **Architecture:** GPUs are massively parallel processors. They consist of thousands of smaller cores (CUDA cores on NVIDIA, or Stream Processors on AMD). These cores work simultaneously on many different calculations.
+* **Strengths:**
+    * **General-Purpose:** Excellent at a wide range of tasks, including:
+        * **Machine Learning (ML):** Training and inference of deep learning models (image recognition, natural language processing, etc.) – this is *their* primary strength.
+        * **Scientific Computing:** Simulations, fluid dynamics, weather forecasting.
+        * **Video Editing & Processing:** Encoding, decoding, and effects processing.
+        * **Cryptocurrency Mining:** Historically, they were very efficient for this.
+    * **Flexibility:** Highly adaptable to different algorithms and data
+
+--- PROMPT: Give me three tips for visiting Kyoto.
+<start_of_turn>user
+Give me three tips for visiting Kyoto.<end_of_turn>
+<start_of_turn>model
+Okay, here are three tips for a fantastic visit to Kyoto, covering a range of things to consider:
+
+1. **Embrace the Public Transportation:** Kyoto is incredibly easy to navigate with a combination of buses and trains. Invest in a day pass or ICOCA card (a rechargeable travel card) for cost-effective travel. Seriously, ditch the taxis for a significant portion of your time – it’s much more efficient and a great way to see the city. Download a navigation app like Google Maps or Japan Transit Planner for real-time updates.
+
+2. **Prioritize Gardens & Temples (But Don't Overdo It):** Kyoto is famous for its stunning gardens and temples. However, don't try to see *everything*. Focus on a few key sites that genuinely interest you – perhaps the Golden Pavilion (Kinkaku-ji), Fushimi Inari Shrine (with its thousands of red torii gates), or Kiyomizu-dera Temple.  Allocate a good chunk of your time to these, and then wander off to discover smaller, equally beautiful spots. 
+
+3. **Learn Basic Japanese Phrases:** While many people in tourist areas speak some
+
+--- PROMPT: Explain what speculative execution is in one sentence.
+<start_of_turn>user
+Explain what speculative execution is in one sentence.<end_of_turn>
+<start_of_turn>model
+Speculative execution refers to a strategy where an investor makes a large, potentially risky bet on a future asset or market movement, hoping to profit from a significant price increase before the actual outcome is realized.<end_of_turn>
+
+======================================================================
+AFTER FINE-TUNING
+======================================================================
+
+--- PROMPT: What is the difference between a GPU and a TPU?
+<start_of_turn>user
+What is the difference between a GPU and a TPU?<end_of_turn>
+<start_of_turn>model
+GPU and TPU are both types of processors that are used to run computer programs. However, they are designed for different types of tasks. GPUs are designed for parallel processing, while TPUs are designed for matrix multiplication.<end_of_turn>
+
+--- PROMPT: Give me three tips for visiting Kyoto.
+<start_of_turn>user
+Give me three tips for visiting Kyoto.<end_of_turn>
+<start_of_turn>model
+1.  **Visit the Fushimi Inari Shrine:** This shrine is famous for its thousands of red torii gates that wind up the mountain.
+2.  **Visit the Golden Pavilion:** This temple is famous for its gold leaf exterior.
+3.  **Visit the Arashiyama Bamboo Grove:** This is a beautiful bamboo forest that is located in Arashiyama.<end_of_turn>
+
+--- PROMPT: Explain what speculative execution is in one sentence.
+<start_of_turn>user
+Explain what speculative execution is in one sentence.<end_of_turn>
+<start_of_turn>model
+Speculative execution is a strategy where a trader or investor makes a large trade based on the expectation that the price will move in a certain direction, and then executes the trade at the highest price available.<end_of_turn>

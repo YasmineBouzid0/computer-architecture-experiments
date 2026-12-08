@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Generated report artifacts (rebuild from source + CSVs)
+# Note: figures/*.png are committed so report.md renders on GitHub.
+colab-gpu-tpu/report/report.html
+colab-gpu-tpu/report/_tables/
+
+# Cloned PoC repos (fetched by setup scripts; do not vendor)
+meltdown-spectre/poc/meltdown/
+meltdown-spectre/poc/spectre-attack-demo/
+meltdown-spectre/poc/spectre-meltdown-checker/
+
+# OS
+.DS_Store
+
+# Editor / tooling
+.claude/
+.vscode/
+*.lock

@@ -1,0 +1,19 @@
+Using private SSH key [/Users/yasminebouzid/.ssh/google_compute_engine] to log in.
+GRUB_CMDLINE_LINUX_DEFAULT="console=ttyS0,115200 mitigations=off nopti nospectre_v1 nospectre_v2"
+Adding boot menu entry for UEFI Firmware Settings ...
+done
+=== confirm grub.cfg now carries the flags ===
+	  linux	/boot/vmlinuz-6.8.0-1073-gcp root=PARTUUID=f98f3b98-b305-4949-9efe-27d09c2fe7dc ro  console=ttyS0,115200 mitigations=off nopti nospectre_v1 nospectre_v2
+FLAGS PRESENT
+Connection to 34.69.122.194 closed by remote host.
+
+Recommendation: To check for possible causes of SSH connectivity issues and get
+recommendations, rerun the ssh command with the --troubleshoot option.
+
+gcloud compute ssh meltdown-lab --project=project-4d8f25a5-6691-4a38-8d6 --zone=us-central1-a --troubleshoot
+
+Or, to investigate an IAP tunneling issue:
+
+gcloud compute ssh meltdown-lab --project=project-4d8f25a5-6691-4a38-8d6 --zone=us-central1-a --troubleshoot --tunnel-through-iap
+
+ERROR: (gcloud.compute.ssh) [/usr/bin/ssh] exited with return code [255].

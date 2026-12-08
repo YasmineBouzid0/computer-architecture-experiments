@@ -1,0 +1,3 @@
+=== ./test ===
+Expect: Have a good day.
+   Got: Have a good day.

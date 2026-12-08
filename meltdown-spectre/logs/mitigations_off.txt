@@ -1,0 +1,10 @@
+Using private SSH key [/Users/yasminebouzid/.ssh/google_compute_engine] to log in.
+=== cmdline ===
+BOOT_IMAGE=/boot/vmlinuz-6.8.0-1073-gcp root=PARTUUID=f98f3b98-b305-4949-9efe-27d09c2fe7dc ro console=ttyS0,115200 mitigations=off nopti nospectre_v1 nospectre_v2 panic=-1
+=== meltdown status ===
+Vulnerable
+=== spectre_v1/v2 ===
+Vulnerable: __user pointer sanitization and usercopy barriers only; no swapgs barriers
+Vulnerable; IBPB: disabled; STIBP: disabled; PBRSB-eIBRS: Not affected; BHI: Vulnerable
+=== pti still in flags? ===
+pti ABSENT (KPTI off, good)

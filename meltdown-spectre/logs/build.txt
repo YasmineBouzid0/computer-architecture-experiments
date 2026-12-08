@@ -1,0 +1,35 @@
+Using private SSH key [/Users/yasminebouzid/.ssh/google_compute_engine] to log in.
+deps installed: gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0
+=== clone Meltdown (IAIK) ===
+=== clone Spectre (flxwu) ===
+
+=== build Meltdown ===
+make -C libkdump
+make[1]: Entering directory '/home/yasminebouzid/meltdown/libkdump'
+gcc -c -m64 -fPIC libkdump.c -o libkdump.o -O3 -pthread -Wno-attributes
+ar rcs libkdump.a libkdump.o 
+gcc -shared -m64 -Wl,-soname,libkdump.so -o libkdump.so libkdump.o -O3 -pthread -Wno-attributes
+make[1]: Leaving directory '/home/yasminebouzid/meltdown/libkdump'
+gcc kaslr.c -o kaslr -m64 -Llibkdump -Ilibkdump -lkdump -static -O3 -pthread -Wno-attributes -m64
+gcc memdump.c -o memdump -m64 -Llibkdump -Ilibkdump -lkdump -static -O3 -pthread -Wno-attributes -m64
+gcc memory_filler.c -o memory_filler -m64 -Llibkdump -Ilibkdump -lkdump -static -O3 -pthread -Wno-attributes -m64
+gcc physical_reader.c -o physical_reader -m64 -Llibkdump -Ilibkdump -lkdump -static -O3 -pthread -Wno-attributes -m64
+gcc reliability.c -o reliability -m64 -Llibkdump -Ilibkdump -lkdump -static -O3 -pthread -Wno-attributes -m64
+gcc secret.c -o secret -m64 -Llibkdump -Ilibkdump -lkdump -static -O3 -pthread -Wno-attributes -m64
+gcc test.c -o test -m64 -Llibkdump -Ilibkdump -lkdump -static -O3 -pthread -Wno-attributes -m64
+--- meltdown binaries ---
+kaslr
+memdump
+physical_reader
+reliability
+secret
+test
+
+=== build Spectre ===
+README.md
+Spectre_Xeonv3_ubuntuXenial.jpeg
+Spectre_i5_ubuntuYakkety.jpeg
+local_cpu.png
+server_cpu.png
+spectre
+spectre.c

@@ -1,0 +1,11 @@
+Meltdown ./test — 3 consecutive runs, mitigations OFF (nopti), Intel Haswell Xeon, kernel 6.8.0-1073-gcp
+######## MELTDOWN ./test x3 (mitigations OFF) ########
+--- run 1 ---
+Expect: Go ahead with the real exploit if you dare
+   Got: Go ahead with the real exploit if you dare
+--- run 2 ---
+Expect: Go ahead with the real exploit if you dare
+   Got: Go ahead with the real exploit if you dare
+--- run 3 ---
+Expect: Go ahead with the real exploit if you dare
+   Got: Go ahead with the real exploit if you dare

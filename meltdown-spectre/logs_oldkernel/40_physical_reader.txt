@@ -1,0 +1,4 @@
+========== 4. Meltdown ./physical_reader <paddr> ==========
+no physical address printed by ./secret; run manually:
+  ./meltdown/secret        # note the physical address it prints
+  ./meltdown/physical_reader <that_addr>   # in a second SSH session

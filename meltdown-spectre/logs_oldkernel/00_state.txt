@@ -1,0 +1,19 @@
+========== 0. kernel + vulnerability state ==========
+Linux meltdown-oldkernel 4.19.0-26-cloud-amd64 #1 SMP Debian 4.19.304-1 (2024-01-09) x86_64 GNU/Linux
+--- cmdline (expect nopti nokaslr ...) ---
+BOOT_IMAGE=/boot/vmlinuz-4.19.0-26-cloud-amd64 root=UUID=a34d89a9-691f-4e77-bb83-a004620f66ac ro console=tty0 console=ttyS0,115200 earlyprintk=ttyS0,115200 scsi_mod.use_blk_mq=Y intel_iommu=off nopti nokaslr nospectre_v2 spec_store_bypass_disable=off l1tf=off noibrs noibpb
+--- vulnerabilities (expect 'Vulnerable') ---
+/sys/devices/system/cpu/vulnerabilities/gather_data_sampling:Not affected
+/sys/devices/system/cpu/vulnerabilities/itlb_multihit:Not affected
+/sys/devices/system/cpu/vulnerabilities/l1tf:Mitigation: PTE Inversion
+/sys/devices/system/cpu/vulnerabilities/mds:Mitigation: Clear CPU buffers; SMT Host state unknown
+/sys/devices/system/cpu/vulnerabilities/meltdown:Vulnerable
+/sys/devices/system/cpu/vulnerabilities/mmio_stale_data:Vulnerable: Clear CPU buffers attempted, no microcode; SMT Host state unknown
+/sys/devices/system/cpu/vulnerabilities/retbleed:Vulnerable
+/sys/devices/system/cpu/vulnerabilities/spec_store_bypass:Vulnerable
+/sys/devices/system/cpu/vulnerabilities/spectre_v1:Mitigation: usercopy/swapgs barriers and __user pointer sanitization
+/sys/devices/system/cpu/vulnerabilities/spectre_v2:Vulnerable, IBPB: disabled, STIBP: disabled, PBRSB-eIBRS: Not affected
+/sys/devices/system/cpu/vulnerabilities/srbds:Not affected
+/sys/devices/system/cpu/vulnerabilities/tsx_async_abort:Not affected
+--- pti flag (expect ABSENT) ---
+pti

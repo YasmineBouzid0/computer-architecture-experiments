@@ -1,0 +1,10 @@
+========== 2. Meltdown ./test x3 ==========
+--- run 1 ---
+Expect: [32;1mDon't panic...[0m
+   Got: [33;1mDon't panic...[0m
+--- run 2 ---
+Expect: [32;1mHow did you get here?[0m
+   Got: [33;1mHow did you get here?[0m
+--- run 3 ---
+Expect: [32;1mHow did you get here?[0m
+   Got: [33;1mHow did you get here?[0m

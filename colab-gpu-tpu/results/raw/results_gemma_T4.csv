@@ -1,0 +1,2 @@
+run_id,platform,device_kind,n_devices,jax,keras,keras_hub,python,colab_runtime,n_examples,seq_len,batch,epochs,steps_per_epoch,compile_epoch_s,epoch_s,step_ms,total_fit_s,peak_mem_gb
+Tesla_T4_20261128_200116,gpu,Tesla T4,1,0.11.1,3.15.1,0.33.0,3.13.16,release-colab-external-images_20261118-060058_RC00,2,256,1,1,2,372.3649849760001,372.3649849760001,186182.49248800005,373.93631812500007,10.543
