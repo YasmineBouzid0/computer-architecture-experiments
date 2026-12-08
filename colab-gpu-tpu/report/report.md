@@ -2,6 +2,8 @@
 
 **Computer Architecture — November experiment**
 
+**Repository:** https://github.com/YasmineBouzid0/computer-architecture-experiments
+
 > **Status:** All three parts are complete on a free-tier **T4 GPU** and **TPU v5e-1**.
 
 ---

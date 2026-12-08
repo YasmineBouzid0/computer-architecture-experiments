@@ -2,6 +2,8 @@
 
 This repository contains two independent experiments for the Computer Architecture course.
 
+**Repository:** https://github.com/YasmineBouzid0/computer-architecture-experiments
+
 ## 1. Meltdown and Spectre attacks
 Reproduce the Meltdown and Spectre proof-of-concept attacks on a Linux system and
 discuss how they work and how they are mitigated.
